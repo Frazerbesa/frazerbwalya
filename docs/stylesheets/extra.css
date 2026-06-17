@@ -1,0 +1,18 @@
+/* Project card cover images: consistent aspect ratio */
+.md-typeset .grid.cards img {
+  border-radius: 6px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Slightly larger card titles */
+.md-typeset .grid.cards > :is(ul, ol) > li,
+.md-typeset .grid > .card {
+  border-radius: 8px;
+}
+
+/* Homepage profile image */
+.md-typeset img[alt="Profile"] {
+  border-radius: 50%;
+}

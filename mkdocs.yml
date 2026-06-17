@@ -1,0 +1,57 @@
+site_name: Frazer Bwalya
+site_description: Geospatial Data Scientist — GIS, spatial analysis & geospatial data engineering
+site_author: Frazer Bwalya
+site_url: https://frazerbesa.github.io
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+  icon:
+    logo: material/earth
+
+nav:
+  - Home: index.md
+  - Projects:
+      - Overview: projects/index.md
+      - G20 Gridded Income Rasters: projects/g20-income-rasters.md
+      - Operation-Area Clustering Dashboard: projects/popex-clustering-dashboard.md
+      - WorldPop Metro Population Projections: projects/worldpop-metro-projections.md
+      - Drive-Time Catchment Analysis: projects/isochrone-catchment-analysis.md
+  - Experience: experience.md
+  - Publications: publications.md
+  - Contact: contact.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search

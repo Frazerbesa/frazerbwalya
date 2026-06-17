@@ -1,7 +1,7 @@
 site_name: Frazer Bwalya
 site_description: Geospatial Data Scientist — GIS, spatial analysis & geospatial data engineering
 site_author: Frazer Bwalya
-site_url: https://frazerbesa.github.io
+site_url: https://frazerbesa.github.io/frazerbwalya/
 
 theme:
   name: material
